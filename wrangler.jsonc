@@ -1,6 +1,9 @@
 {
   "name": "young-leaf-f38b",
   "compatibility_date": "2026-12-29",
+  "build": {
+    "command": "mkdir -p dist && cp index.html dist/index.html"
+  },
   "assets": {
     "directory": "./dist"
   }
